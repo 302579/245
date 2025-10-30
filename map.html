@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>习俗地图 - 浙江端午习俗地图</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/map.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <h1 class="site-title">浙江端午习俗地图</h1>
+            <ul class="nav-menu">
+                <li><a href="index.html">首页</a></li>
+                <li><a href="map.html" class="active">习俗地图</a></li>
+                <li><a href="#">搭配游戏</a></li>
+                <li><a href="#">知识拓展</a></li>
+                <li><a href="#">个人中心</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 主内容区域 -->
+    <main class="map-main">
+        <!-- 左侧交互地图区 (50%宽) -->
+        <section class="map-section">
+            <div class="map-title">
+                <h2>浙江省级地图</h2>
+                <p class="map-hint">点击地域查看习俗详情</p>
+            </div>
+            
+            <div class="map-container">
+                <!-- 地图背景 -->
+                <div class="map-image">
+                    <svg viewBox="0 0 400 500" class="zhejiang-map">
+                        <!-- 浙江省轮廓简化版 -->
+                        <path d="M 100,50 L 250,80 L 320,150 L 350,280 L 300,400 L 200,450 L 100,420 L 50,320 L 60,180 Z" 
+                              fill="#e3f2fd" stroke="#1976d2" stroke-width="2"/>
+                        <text x="200" y="250" text-anchor="middle" font-size="24" fill="#1976d2">浙江省</text>
+                    </svg>
+                </div>
+
+                <!-- 地域标记点 -->
+                <div class="markers">
+                    <div class="marker marker-jiaxing" style="top: 35%; left: 25%;">
+                        <div class="marker-dot"></div>
+                        <div class="marker-label">
+                            <span class="city-name">嘉兴</span>
+                            <span class="custom-name">赛龙舟</span>
+                        </div>
+                    </div>
+
+                    <div class="marker marker-hangzhou" style="top: 45%; left: 50%;">
+                        <div class="marker-dot"></div>
+                        <div class="marker-label">
+                            <span class="city-name">杭州</span>
+                            <span class="custom-name">点雄黄</span>
+                        </div>
+                    </div>
+
+                    <div class="marker marker-taizhou" style="top: 70%; left: 60%;">
+                        <div class="marker-dot"></div>
+                        <div class="marker-label">
+                            <span class="city-name">台州</span>
+                            <span class="custom-name">挂香囊</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="map-controls">
+                <button class="control-btn">切换省级视图</button>
+                <button class="control-btn">切换市级视图</button>
+            </div>
+        </section>
+
+        <!-- 右侧习俗内容区 (50%宽) -->
+        <section class="content-section">
+            <div class="content-header">
+                <h2 class="content-title">地域习俗标题</h2>
+                <div class="content-tabs">
+                    <button class="tab-btn active">视频</button>
+                    <button class="tab-btn">图文</button>
+                    <button class="tab-btn">解读</button>
+                </div>
+            </div>
+
+            <div class="content-body">
+                <!-- 默认提示内容 -->
+                <div class="welcome-message">
+                    <div class="message-icon">📍</div>
+                    <h3>欢迎来到浙江端午习俗地图</h3>
+                    <p>请点击左侧地图上的城市标记，查看该地域的端午习俗详情</p>
+                    
+                    <div class="quick-intro">
+                        <h4>浙江端午习俗概览：</h4>
+                        <ul>
+                            <li><strong>嘉兴赛龙舟：</strong>嘉兴南湖龙舟赛是浙江最具代表性的端午活动之一</li>
+                            <li><strong>杭州点雄黄：</strong>用雄黄酒在额头点"王"字，寓意驱邪避害</li>
+                            <li><strong>台州挂香囊：</strong>制作精美的香囊挂在身上，清香驱虫</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 习俗详情内容区域 -->
+                <div class="custom-details" style="display: none;">
+                    <div class="custom-image">
+                        <div class="placeholder-image">习俗配图区域</div>
+                    </div>
+                    <div class="custom-text">
+                        <h4>习俗介绍</h4>
+                        <p>这里将显示选中地域的习俗详细介绍内容...</p>
+                    </div>
+                    <div class="custom-video">
+                        <div class="video-placeholder">
+                            <span>📹</span>
+                            <p>视频播放区域</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-footer">
+                <button class="nav-btn">切换地域</button>
+                <a href="index.html" class="nav-btn btn-back">返回首页</a>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
